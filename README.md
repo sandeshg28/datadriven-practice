@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-30 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-29 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-29 |
