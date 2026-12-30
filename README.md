@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-30 |
 | [Accessories Not Included](./practice/sql/accessories-not-included) | SQL | Medium | 2026-12-30 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-30 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-30 |
