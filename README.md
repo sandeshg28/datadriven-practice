@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-30 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-30 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-12-30 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-30 |
