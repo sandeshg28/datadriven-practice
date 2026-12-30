@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-29 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-27 |
 | [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-27 |
 
