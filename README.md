@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Crowd Favorites](./practice/sql/crowd-favorites) | SQL | Medium | 2026-12-30 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-12-30 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-12-30 |
 | [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-30 |
