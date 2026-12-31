@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cause for Alarm](./practice/sql/cause-for-alarm) | SQL | Medium | 2026-12-31 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-31 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-31 |
 | [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-12-30 |
