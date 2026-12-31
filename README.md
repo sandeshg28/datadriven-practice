@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-31 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-12-31 |
 | [Cause for Alarm](./practice/sql/cause-for-alarm) | SQL | Medium | 2026-12-31 |
