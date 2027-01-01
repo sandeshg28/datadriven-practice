@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2027-01-01 |
 | [Still Running](./practice/sql/still-running) | SQL | Hard | 2027-01-01 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
