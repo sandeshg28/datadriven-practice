@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-31 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-31 |
