@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/slimshady), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2027-01-02 |
 | [The Long Quiet](./practice/sql/the-long-quiet) | SQL | Hard | 2027-01-02 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2027-01-02 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2027-01-02 |
